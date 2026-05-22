@@ -1,0 +1,2 @@
+# Blixten-kauppa
+Osta juttuja 
